@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REH Entertainment</title>
+
+<style>
+  :root {
+    --pink: #ff6ec7;
+    --purple: #b084f7;
+    --dark: #0a0a0a;
+    --white: #ffffff;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  body {
+    background: var(--dark);
+    color: var(--white);
+    overflow-x: hidden;
+  }
+
+  header {
+    text-align: center;
+    padding: 25px 15px;
+    background: linear-gradient(90deg, var(--pink), var(--purple));
+    color: var(--white);
+  }
+
+  header img {
+    width: 120px;
+    animation: fadeIn 2s ease;
+  }
+
+  nav {
+    margin-top: 15px;
+  }
+
+  nav a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+  }
+
+  nav a:hover {
+    color: #ffe1f5;
+  }
+
+  section {
+    padding: 60px 25px;
+    text-align: center;
+    animation: fadeUp 1.2s ease;
+  }
+
+  section h2 {
+    font-size: 2.2em;
+    margin-bottom: 20px;
+    background: linear-gradient(90deg, var(--pink), var(--purple));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  section p {
+    font-size: 1.1em;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  img {
+    max-width: 250px;
+    border-radius: 20px;
+    margin: 20px 0;
+    box-shadow: 0 0 20px rgba(255,110,199,0.4);
+    transition: transform 0.3s ease;
+  }
+
+  img:hover {
+    transform: scale(1.05);
+  }
+
+  .button {
+    display: inline-block;
+    padding: 12px 25px;
+    margin: 15px;
+    background: linear-gradient(90deg, var(--pink), var(--purple));
+    color: var(--white);
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+
+  .button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px var(--pink);
+  }
+
+  footer {
+    background: #111;
+    color: #aaa;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9em;
+  }
+
+  /* Animations */
+  @keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.9); }
+    to { opacity: 1; transform: scale(1); }
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* Mobile friendly */
+  @media (max-width: 600px) {
+    section h2 { font-size: 1.8em; }
+    section p { font-size: 1em; }
+    img { max-width: 180px; }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <img src="reh_entertainment_logo.png" alt="REH Entertainment Logo">
+  <h1>REH Entertainment</h1>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#hollyberry">Hollyberry</a>
+    <a href="#auditions">Auditions</a>
+    <a href="#socials">Socials</a>
+  </nav>
+</header>
+
+<section id="about">
+  <h2>About REH Entertainment</h2>
+  <img src="ruby_ceo.jpg" alt="Ruby - CEO of REH Entertainment">
+  <p>At REH Entertainment, we strive to create an all-inclusive environment where young people aged 13+ can achieve their dreams of becoming music artists.<br><br>
+  We produce, write, choreograph, and record all our music by hand. Our mission is to help young musicians thrive and create a strong, supportive community — balancing fun and creativity with professional growth.</p>
+</section>
+
+<section id="hollyberry" style="background:#fff; color:#000;">
+  <h2>Hollyberry</h2>
+  <img src="hollyberry_logo.jpg" alt="Hollyberry Logo">
+  <p>Pre-debut group <strong>Hollyberry</strong> will officially debut on <strong>October 25th</strong>! Follow them for updates, behind-the-scenes content, and exclusive sneak peeks into their journey.</p>
+  <a class="button" href="https://www.tiktok.com/@hollyberryoffic1al?_t=ZN-90ZqJ0THwk2&_r=1" target="_blank">Follow on TikTok</a>
+</section>
+
+<section id="auditions">
+  <h2>Auditions</h2>
+  <p>Think you have what it takes to shine? Join REH Entertainment and show us your talent! Submit your audition or contact us to learn more about our artist development program.</p>
+  <a class="button" href="mailto:info@rehent.com">Apply via Email</a>
+  <p>Or reach out via TikTok:</p>
+  <a class="button" href="https://www.tiktok.com/@rubyrehent?_t=ZN-90ZqK3BqZ7e&_r=1" target="_blank">Ruby Direct</a>
+  <a class="button" href="https://www.tiktok.com/@reh123entertainment?_t=ZN-90ZqNHgLCQ2&_r=1" target="_blank">EI Direct</a>
+</section>
+
+<section id="socials" style="background:#1a1a1a;">
+  <h2>Follow Us</h2>
+  <p>Stay connected with REH Entertainment and our artists!</p>
+  <div class="socials">
+    <a class="button" href="https://www.tiktok.com/@hollyberryoffic1al?_t=ZN-90ZqJ0THwk2&_r=1" target="_blank">Hollyberry TikTok</a>
+    <a class="button" href="https://www.tiktok.com/@rubyrehent?_t=ZN-90ZqK3BqZ7e&_r=1" target="_blank">REH Ruby TikTok</a>
+    <a class="button" href="https://www.tiktok.com/@reh123entertainment?_t=ZN-90ZqNHgLCQ2&_r=1" target="_blank">REH EI TikTok</a>
+    <p>Instagram — Coming Soon</p>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 REH Entertainment. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
